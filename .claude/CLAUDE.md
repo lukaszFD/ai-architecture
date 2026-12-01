@@ -55,6 +55,18 @@ Przedmioty: `01-ASAI-LLM01` fundamenty LLM · `02-ASAI-GENAI02` RAG/agenci · `0
 - Unikaj nadmiaru linków w dokumentacji – tylko te, które naprawdę coś wnoszą.
 - Preferuj praktyczne, gotowe do użycia rozwiązania zamiast teorii.
 
+## Prace domowe
+- Każda praca domowa ma w swoim folderze `homework/` plik `README.md` z opisem zawartości:
+  - nagłówek: przedmiot, zjazd, prowadzący, źródło zadania (plik i nr slajdu),
+  - treść zadania w 1–2 zdaniach,
+  - tabela „Do oddania”: każdy plik lub folder z pracy + jedno krótkie zdanie, co się w nim znajduje,
+  - wnioski i uwagi z przygotowania (np. braki w materiałach prowadzącego).
+- Na koniec generowania pracy domowej wypisz w odpowiedzi (NIE zapisuj w żadnym pliku) gotową wiadomość do prowadzącego:
+  - „Dzień dobry,”, jedno zdanie, co przesyłam (przedmiot, nr i tytuł pracy, slajd), `Link do repozytorium: [LINK]`,
+  - lista zawartości folderu `homework/`: po jednym krótkim zdaniu na plik,
+  - 1–2 zdania o najważniejszych uwagach (jeśli są),
+  - „Pozdrawiam,” i podpis: Łukasz Dejko.
+
 ## Format notatek
 - Nagłówek: przedmiot, data, prowadzący.
 - Sekcje: Kluczowe tezy / Szczegóły / Odniesienie do praktyki w banku (IAM, compliance, ryzyko) / Pytania otwarte.
