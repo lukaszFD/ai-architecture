@@ -21,3 +21,9 @@ Napisać prompt, który zleci agentowi AI zakodowanie ankiety online: o czym mar
 - Pytania nawiązują bezpośrednio do oferty z ulotki: 4 style wypraw i usługi Travel Concierge.
 - RODO jest wpisane w prompt od początku, a nie doklejone na końcu: anonimowość domyślnie, e-mail dobrowolny i przechowywany osobno.
 - Odpowiedzi otwarte analizuje LLM, a człowiek weryfikuje wybraną próbkę.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · wykład 1: krajobraz GenAI](z_01_krajobraz_ai.md) – źródło zadania (praca domowa 1)
+- [EVAL05 · zjazd 1: hipoteza wartości](../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-01_2026-11-07/ASAI-EVAL05%20Zjazd%201.md) – hipoteza wartości dla ankiety

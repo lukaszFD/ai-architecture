@@ -134,3 +134,8 @@ W trzech wierszach nazwijcie działanie, które można sprawdzić. Podajcie wars
 | Do kogo idzie sprawa i z jakim materiałem? | … |
 
 5.12.2026 do godz. 23:59 odeślijcie cały plik karty na kanale przedmiotu na Discordzie. Punkt otrzymujecie za części C i D; dostaje go każdy członek grupy za pracę oddaną w terminie.
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [SEC08 · zajęcia 2: bramka G1](../08-zaj02-prezentacja.md) – zajęcia 2

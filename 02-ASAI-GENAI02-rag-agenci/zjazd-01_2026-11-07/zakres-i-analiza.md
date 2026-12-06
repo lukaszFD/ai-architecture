@@ -56,3 +56,10 @@ Pełna lista pytań znajduje się w pliku [prompt.md](prompt.md).
 Jedna strona dla właściciela biura:
 - 3–4 wykresy: popularność wypraw, usługi Concierge, bariery, budżet,
 - lista konkretnych rekomendacji, np. „rodziny z dziećmi wybierają lodge, a nie namiot, więc warto dodać wariant rodzinny wyprawy do Serengeti”.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · praca domowa 1 (ankieta)](README.md) – praca domowa
+- [GENAI02 · prompt ankiety](prompt.md) – prompt, który zbiera te dane
+- [SEC08 · karta przypadku grupy](../../08-ASAI-SEC08-security-governance/zjazd-01_2026-11-07/homework/08-teczka-grupa-SecurityAI.md) – dane osobowe i minimalizacja w karcie przypadku

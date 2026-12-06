@@ -102,3 +102,12 @@ Slajd 11 pokazuje pięć ról, które w każdym projekcie AI w PGP ciągną w in
 | Head of Platform | obciążenie ERP, awarie, dyżury | brak zapytań do produkcyjnego ERP (Read-Model), chatbota można wyłączyć bez wpływu na wycenę |
 | CDO | rabaty w lokalnych arkuszach, duplikaty indeksów | jedno źródło cen z właścicielem, porządkowanie katalogu przed wdrożeniem |
 | Lead EA | dług w ERP i doraźne integracje | Read-Model jako nowy komponent z właścicielem, spłata długu arkuszy rabatowych |
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [INT03 · wykład 2: interesariusze i dług](../wyklad-2.md) – źródło zadania
+- [INT03 · ADR-01A](ADR-01A.md) – decyzja, przy której persony się ścierają
+- [INT03 · wykład 1: Enterprise Architecture](../../zjazd-01_2026-11-07/wyklad-1-v2.md) – persony warsztatowe
+- [SEC08 · zajęcia 2: bramka G1](../../../08-ASAI-SEC08-security-governance/zjazd-02_2026-11-21/08-zaj02-prezentacja.md) – trzy linie obrony (rola CISO)
+- [Słownik pojęć](../../../glossary.md) – Model Salience, ARB

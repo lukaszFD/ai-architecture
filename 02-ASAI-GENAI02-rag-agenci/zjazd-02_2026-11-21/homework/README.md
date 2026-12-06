@@ -44,3 +44,15 @@ Napisać zestaw 10 testów do oceny jakości Asystenta z Zadania 03 (slajd 32). 
 - Skrypt `dane_z_umowy.py` wymaga uruchamiania kodu. W projekcie claude.ai działa to przez code execution, ale w ChatGPT skill nie uruchomi się tak samo. Czy porównujemy asystentów na obu platformach tym samym zestawem testów?
 - Czy ocenę kryteriów niekrytycznych (ton, format) można zautomatyzować przez LLM-as-a-judge, a człowiek oceniałby tylko kryteria [K]?
 - Kto w Wielbłądexie jest „opiekunem klienta” i „działem prawnym” dla eskalacji? Skill zakłada te role, ale ich nie opisuje.
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [GENAI02 · scenariusze testowe](scenariusze-testowe.md) – scenariusze i kryteria
+- [GENAI02 · wykład 2: narzędzia](../z_02_narzedzia.md) – źródło zadania
+- [EVAL05 · zjazd 2: co znaczy dobra jakość](../../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-02_2026-11-21/ASAI-EVAL05_Zjazd02_Prezentacja_2026-11-22.md) – metryka z progiem
+- [SEC08 · zajęcia 3: granice zaufania](../../../08-ASAI-SEC08-security-governance/zjazd-02_2026-11-21/08-zaj03-prezentacja.md) – prompt injection w treści od klienta
+- [Słownik pojęć](../../../glossary.md) – Eval, held-out, pass^k, prompt injection
+- [Cyber Sentinel × kurs – analiza powiązań](../../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#80 golden set z prompt injection](https://github.com/lukaszFD/cyber-sentinel/issues/80) – golden set z przypadkami injection
+- Cyber Sentinel [#81 Prompt Eval replay](https://github.com/lukaszFD/cyber-sentinel/issues/81) – powtarzalne uruchamianie testów przed aktywacją promptu

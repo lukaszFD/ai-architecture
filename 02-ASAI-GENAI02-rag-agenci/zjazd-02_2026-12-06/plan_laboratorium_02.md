@@ -368,3 +368,9 @@ ollama create bielik-local -f Modelfile
 - Tool use / Tool Runner (Python SDK): https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
 - Bielik w Ollamie: https://ollama.com/SpeakLeash · GGUF: https://huggingface.co/speakleash
 - Praca domowa 2: `wk_03/praca_domowa._02.txt`
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · wykład 3: agenci AI](z_03_Agenci_ai.md) – wykład, do którego jest laboratorium
+- [INT03 · Cyber Sentinel – building bloki agenta](../../03-ASAI-INT03-integracja-enterprise/zjazd-03_2026-12-05/cyber-sentinel-building-blocks.md) – bloki agenta na przykładzie własnego projektu

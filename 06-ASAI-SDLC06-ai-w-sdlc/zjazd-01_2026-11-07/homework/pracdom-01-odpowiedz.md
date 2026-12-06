@@ -35,3 +35,12 @@ Treść zadania: `../pracdom 01.md`
 
 - **US-01 → L4 tylko z guardrails:** agent ma osobną tożsamość z uprawnieniem wyłącznie do plików i18n/szablonów, a każda jego zmiana trafia do audytu (odpowiedź na uwagę CISO).
 - **US-06:** największy zwrot z AI (argument dla CFO) to nie przepisanie kodu, tylko przechwycenie wiedzy Pana Zdzisława, zanim odejdzie.
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [SDLC06 · treść pracy domowej 1](pracdom%2001.md) – treść zadania
+- [SDLC06 · wykład 1: tryby pracy AI](../SDLC%20wykład%2001.md) – poziomy autonomii z wykładu
+- [SDLC06 · wykład 2: Minions i Dark Factory](../../zjazd-02_2026-11-21/SDLC%20wykład%2002.md) – dwa podejścia do autonomii
+- [Cyber Sentinel × kurs – analiza powiązań](../../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#42 Epic: Agentic development](https://github.com/lukaszFD/cyber-sentinel/issues/42) – poziom autonomii agentów projektu: człowiek zatwierdza zmiany

@@ -164,3 +164,10 @@ Każdy bierze inne twierdzenie Z: sprawdza je albo proponuje, jak sprawdzić. St
 | Imię | Twierdzenie (pole) | Jak sprawdzone albo jak sprawdzić, źródło | Status po |
 |---|---|---|---|
 | … | … | … | Z / CD / D |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · karta wzorcowa](ASAI-EVAL05_40_UCZ_Zjazd01-3-Karta-wzorcowa_v1.17.md) – wzór wypełnienia
+- [EVAL05 · karta grupy](homework/ASAI-EVAL05_21_Karta-Zjazd01_wypelniona.md) – karta grupy
+- [EVAL05 · Primer 01](ASAI-EVAL05_40_UCZ_Zjazd01-2-Primer_v2.33.md) – pola zjazdu 1

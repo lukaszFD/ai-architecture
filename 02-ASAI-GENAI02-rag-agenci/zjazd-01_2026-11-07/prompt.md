@@ -72,3 +72,10 @@ Komentarze w kodzie po angielsku.
 | Konkretna technologia | prosty, łatwy do uruchomienia i sprawdzenia stos |
 | Fikcyjne dane testowe | można przetestować analizę, zanim spłyną prawdziwe odpowiedzi |
 | Plan przed kodowaniem | człowiek może skorygować kierunek, zanim agent napisze kod |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · praca domowa 1 (ankieta)](README.md) – praca domowa, której częścią jest prompt
+- [GENAI02 · zakres danych i analiza](zakres-i-analiza.md) – zakres danych, które zbiera ankieta
+- [GENAI02 · wykład 2: narzędzia](../zjazd-02_2026-11-21/z_02_narzedzia.md) – specyfikacja i techniki promptu

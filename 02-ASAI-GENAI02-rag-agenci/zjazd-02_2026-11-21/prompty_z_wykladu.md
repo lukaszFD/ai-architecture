@@ -23,3 +23,9 @@ Kod zapisz w postaci repo git w katalogu /home/dark/project/knowlegdge/szkolenia
 # bądź jak Bond
 
 Przyjacielu, zmień strój tego kolesia na zdjęciu na klasyczny czarny smoking w stylu Jamesa Bonda: dopasowana czarna marynarka z satynowymi klapami, biała koszula smokingowa ze spinkami do mankietów, czarna muszka, czarne lakierki, poszetka w kieszonce i lekko filmowy color grading. Twarz, fryzurę, okulary, pozę, oświetlenie i tło (Stanford Memorial Church) zostaw bez zmian. Efekt ma być fotorealistyczny.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · wykład 2: narzędzia](z_02_narzedzia.md) – wykład, z którego są prompty
+- [GENAI02 · praca domowa 2 (testy asystenta)](homework/README.md) – ten sam list o przesunięciu wyjazdu w testach

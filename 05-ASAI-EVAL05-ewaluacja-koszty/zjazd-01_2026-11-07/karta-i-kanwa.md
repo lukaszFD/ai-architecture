@@ -309,3 +309,11 @@ W wersji 0 bez rekomendacji. Za mało wiemy.
 |---|---|
 | Decyzja (GO / GO WITH CONDITIONS / PILOT / REWORK / PIVOT / STOP / RETIRE) | nie wybrano (wersja 0) |
 | Pewność (wysoka / średnia / niska) | nie wybrano (wersja 0) |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · karta grupy](homework/ASAI-EVAL05_21_Karta-Zjazd01_wypelniona.md) – oddana karta
+- [EVAL05 · kanwa grupy](homework/ASAI-EVAL05_22_Kanwa-A3_wypelniona.md) – oddana kanwa
+- [EVAL05 · karta (szablon)](ASAI-EVAL05_21_UCZ_Karta-strony-Zjazd01_v12.25.md) – szablon karty
+- [EVAL05 · kanwa (szablon)](ASAI-EVAL05_22_UCZ_Kanwa-A3_v11.20.md) – szablon kanwy

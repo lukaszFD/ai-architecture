@@ -27,3 +27,7 @@ Sprawdzam 4 obszary, każdy 2 pytaniami:
 - Strona wyników pokazuje sumę, wynik w każdym obszarze (0–2) i czas rozwiązywania (czas nie wpływa na punkty).
 - Interpretacja: **0–3** – rozgrzewka, **4–6** – solidnie, **7–8** – świetnie.
 - Strona z pytaniami ma przycisk „Wyślij”, wyniki są na osobnej stronie.
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)

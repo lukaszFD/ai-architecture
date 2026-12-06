@@ -15,3 +15,8 @@
 *.rtf
 # Office lock files
 ~$*
+
+# Obsidian: local workspace state (vault settings may be committed later)
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/

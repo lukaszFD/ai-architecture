@@ -80,3 +80,15 @@ W trzech wierszach nazwijcie działanie, które można sprawdzić. Podajcie wars
 | Do kogo idzie sprawa i z jakim materiałem? | **Brak dowodu w terminie albo negatywny wynik testu:** właściciel techniczny → kierownik serwisu, z raportem testów i wyciągiem z dziennika audytu.<br>**Incydent** (fragment spoza uprawnień lub mail poza domenę): dyżurny bezpieczeństwa IT od razu wyłącza asystenta i przekazuje sprawę do funkcji bezpieczeństwa IT i IOD z wyciągiem z dziennika (czas, użytkownik, dokument, odbiorca). IOD ocenia, czy to naruszenie ochrony danych (72 h na zgłoszenie do UODO). |
 
 5.12.2026 do godz. 23:59 odeślijcie cały plik karty na kanale przedmiotu na Discordzie. Punkt otrzymujecie za części C i D; dostaje go każdy członek grupy za pracę oddaną w terminie.
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [SEC08 · karta G1 (szablon)](08-zaj2-bramka-G1.md) – szablon
+- [SEC08 · zajęcia 2: bramka G1](../08-zaj02-prezentacja.md) – zajęcia 2
+- [SEC08 · karta przypadku grupy](../../zjazd-01_2026-11-07/homework/08-teczka-grupa-SecurityAI.md) – karta przypadku z zajęć 1
+- [EVAL05 · opis use case grupy](../../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-01_2026-11-07/homework/ASAI-EVAL05_43_Opis-use-case_wypelniony.md) – ten sam przypadek w EVAL05
+- [Słownik pojęć](../../../glossary.md) – G1, RACI, katalog kontrolek
+- [Cyber Sentinel × kurs – analiza powiązań](../../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#78 AI inventory i kill criterion](https://github.com/lukaszFD/cyber-sentinel/issues/78) – wpis do rejestru AI
+- Cyber Sentinel [#84 inwentaryzacja NHI](https://github.com/lukaszFD/cyber-sentinel/issues/84) – właściciele tożsamości technicznych

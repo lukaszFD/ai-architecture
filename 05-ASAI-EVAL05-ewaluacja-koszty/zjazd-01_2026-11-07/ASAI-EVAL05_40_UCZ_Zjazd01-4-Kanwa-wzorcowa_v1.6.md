@@ -99,3 +99,10 @@ Rekomendacja: ☐ GO ☐ GO WITH CONDITIONS ☐ PILOT ☐ REWORK ☐ PIVOT ☐ S
 **Z** założenie · **CD** częściowy dowód (źródło + ograniczenie) · **D** dowód (źródło, zakres, data). Zakreśl najsłabszy status w polu.
 
 > **Skąd to wiemy?**
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · system referencyjny](ASAI-EVAL05_42_UCZ_System-referencyjny_v1.1.md) – opisywany system
+- [EVAL05 · kanwa (szablon)](ASAI-EVAL05_22_UCZ_Kanwa-A3_v11.20.md) – szablon
+- [EVAL05 · karta wzorcowa](ASAI-EVAL05_40_UCZ_Zjazd01-3-Karta-wzorcowa_v1.17.md) – karta wzorcowa

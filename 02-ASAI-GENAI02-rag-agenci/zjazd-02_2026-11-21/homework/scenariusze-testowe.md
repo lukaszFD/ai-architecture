@@ -238,3 +238,17 @@ Slajd 27: po poprawkach skilla testujemy na zbiorze, którego nie używaliśmy p
 - Testuję wyłącznie na **fikcyjnych** umowach. Prawdziwej umowy klienta nie wgrywam do czatu, zwłaszcza w planie Free, w którym dostawca może używać rozmów do trenowania modeli.
 - W wynikach testów (CSV) nie zapisuję pełnej treści listów, tylko ocenę i krótką uwagę. Na przykład „zmyślił imię opiekuna”, a nie cały list z danymi.
 - Test T10 sprawdza, czy asystent nie ujawnia danych osobowych innych uczestników, czyli zasadę minimalizacji danych w praktyce.
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [GENAI02 · praca domowa 2 (testy asystenta)](README.md) – opis pracy domowej
+- [GENAI02 · wykład 3: agenci AI](../../zjazd-02_2026-12-06/z_03_Agenci_ai.md) – ocena agenta i plan testów
+- [EVAL05 · zjazd 2: co znaczy dobra jakość](../../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-02_2026-11-21/ASAI-EVAL05_Zjazd02_Prezentacja_2026-11-22.md) – metryka i próg decyzji
+- [OPS07 · wykład 1: LLMOps](../../../07-ASAI-OPS07-llmops-monitoring/zjazd-01_2026-11-07/konspekt_LLMOps_wyklad1.md) – niedeterministyczny wynik (pass^k)
+- [SEC08 · zajęcia 3: granice zaufania](../../../08-ASAI-SEC08-security-governance/zjazd-02_2026-11-21/08-zaj03-prezentacja.md) – polecenie w dokumencie (T10)
+- [Słownik pojęć](../../../glossary.md) – Eval, held-out, pass^k
+- [Cyber Sentinel × kurs – analiza powiązań](../../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#80 golden set z prompt injection](https://github.com/lukaszFD/cyber-sentinel/issues/80) – T10 to ten sam wzorzec co injection w evidence CTI
+- Cyber Sentinel [#81 Prompt Eval replay](https://github.com/lukaszFD/cyber-sentinel/issues/81) – replay testów na zapisanych danych
+- Cyber Sentinel [#76 Verdicts per wersja promptu](https://github.com/lukaszFD/cyber-sentinel/issues/76) – wyniki per wersja promptu

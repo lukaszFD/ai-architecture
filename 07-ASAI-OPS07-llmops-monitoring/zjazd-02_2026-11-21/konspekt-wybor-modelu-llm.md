@@ -417,3 +417,14 @@ Główne cechy:
 13. **B** – firma jest już w ekosystemie chmurowym (AWS) i wymaga rezydencji danych w UE, SLA, jednej faktury oraz obsługi przewidywalnego, dużego obciążenia (rezerwacja przepustowości).
 14. **C** – OpenRouter: jedno konto, jeden klucz i jedno rozliczenie dla wielu modeli zamkniętych i otwartych, routing i fallback oraz porównywanie cen i wydajności tego samego modelu u różnych providerów.
 15. **A** – własny, dotrenowany model otwarty, stałe duże obciążenie (dedykowane GPU bywa tańsze niż płatność za token), kontrola nad wagami i brak zależności od dostawcy wskazują na Hugging Face.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [OPS07 · cheatsheet wyboru modelu](cheatsheet-wybor-modelu.md) – cheatsheet
+- [OPS07 · ocena kandydatów (selektor modeli)](wybor-modelu-2026-11-20.md) – ocena kandydatów
+- [OPS07 · wykład 1: LLMOps](../zjazd-01_2026-11-07/konspekt_LLMOps_wyklad1.md) – poprzedni wykład
+- [GENAI02 · wykład 3: agenci AI](../../02-ASAI-GENAI02-rag-agenci/zjazd-02_2026-12-06/z_03_Agenci_ai.md) – wybór modelu dla agenta (GENAI02)
+- [PM04 · zjazd 1: czy projekt potrzebuje AI](../../04-ASAI-PM04-zarzadzanie-projektami/zjazd-01_2026-11-07/Zjazd_01_Prezentacja.md) – build, buy, API (PM04)
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#72 Epic: AI observability and evaluation](https://github.com/lukaszFD/cyber-sentinel/issues/72) – tokeny i koszt per wersja promptu

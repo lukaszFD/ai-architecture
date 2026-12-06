@@ -685,3 +685,15 @@ Atrybuty: `gen_ai.request.model` · `gen_ai.usage.input_tokens` · `gen_ai.usage
 - Materiały i nagranie: architekturaai.pl → Przedmioty → 02
 - Kanał przedmiotu na Discordzie: `#02-genai`
 - Na następne zajęcia: zrób pracę domową (prompt), zbudujemy pierwsze narzędzie.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · praca domowa 1 (ankieta)](README.md) – praca domowa 1 z tego wykładu
+- [GENAI02 · wykład 2: narzędzia](../zjazd-02_2026-11-21/z_02_narzedzia.md) – kolejny wykład
+- [OPS07 · wykład 1: LLMOps](../../07-ASAI-OPS07-llmops-monitoring/zjazd-01_2026-11-07/konspekt_LLMOps_wyklad1.md) – architektura aplikacji LLM i obserwowalność
+- [EVAL05 · zjazd 2: co znaczy dobra jakość](../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-02_2026-11-21/ASAI-EVAL05_Zjazd02_Prezentacja_2026-11-22.md) – metryki jakości odpowiedzi
+- [INT03 · wykład 2: interesariusze i dług](../../03-ASAI-INT03-integracja-enterprise/zjazd-02_2026-11-21/wyklad-2.md) – Shadow AI i interesariusze
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#72 Epic: AI observability and evaluation](https://github.com/lukaszFD/cyber-sentinel/issues/72) – metryki operacyjne, kosztów i jakości oraz obserwowalność
+- Cyber Sentinel [#81 Prompt Eval replay](https://github.com/lukaszFD/cyber-sentinel/issues/81) – testy promptu w pipeline (LLM-as-a-Judge, BAML)

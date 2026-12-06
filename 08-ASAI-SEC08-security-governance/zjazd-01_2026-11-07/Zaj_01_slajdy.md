@@ -147,3 +147,11 @@ flowchart LR
 | 7 pkt | dobra |
 | 8 pkt | dobra plus |
 | 9 pkt | bardzo dobra |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [SEC08 · karta przypadku grupy](homework/08-teczka-grupa-SecurityAI.md) – karta przypadku grupy
+- [SEC08 · zajęcia 2: bramka G1](../zjazd-02_2026-11-21/08-zaj02-prezentacja.md) – kolejne zajęcia
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#78 AI inventory i kill criterion](https://github.com/lukaszFD/cyber-sentinel/issues/78) – warunek wstrzymania usługi

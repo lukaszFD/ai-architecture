@@ -315,3 +315,14 @@ flowchart LR
 - Przydział zadań do grup pojawi się na Discordzie; pytania zadawajcie na kanale `#03-integracja`.
 
 Do zobaczenia na zjeździe 3!
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [INT03 · wykład 1: Enterprise Architecture](../zjazd-01_2026-11-07/wyklad-1-v2.md) – poprzedni wykład
+- [INT03 · ADR-01A](homework/ADR-01A.md) – praca domowa ADR-01
+- [INT03 · persony interesariuszy](homework/persony-interesariusze.md) – praca domowa: persony
+- [PM04 · zjazd 1: czy projekt potrzebuje AI](../../04-ASAI-PM04-zarzadzanie-projektami/zjazd-01_2026-11-07/Zjazd_01_Prezentacja.md) – kiedy powiedzieć „nie” projektowi AI
+- [Słownik pojęć](../../glossary.md) – ARB, Model Salience
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#48 Epic: SDLC and testing](https://github.com/lukaszFD/cyber-sentinel/issues/48) – ADR w repozytorium projektu

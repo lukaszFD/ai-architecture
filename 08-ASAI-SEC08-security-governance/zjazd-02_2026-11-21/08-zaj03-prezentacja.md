@@ -97,3 +97,15 @@ flowchart LR
 - **Korzystanie z AI** – wolno. Wklejacie tylko zanonimizowany projekt i piszecie, czego użyliście.
 
 > **Dwie prace, jeden termin:** to druga dzisiejsza praca: osobna karta i osobny punkt. Pierwsza to części C i D karty zajęć 2.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [SEC08 · zajęcia 2: bramka G1](08-zaj02-prezentacja.md) – poprzednie zajęcia
+- [GENAI02 · scenariusze testowe](../../02-ASAI-GENAI02-rag-agenci/zjazd-02_2026-11-21/homework/scenariusze-testowe.md) – prompt injection w testach (GENAI02)
+- [INT03 · Cyber Sentinel – building bloki agenta](../../03-ASAI-INT03-integracja-enterprise/zjazd-03_2026-12-05/cyber-sentinel-building-blocks.md) – guardrails w Cyber Sentinel
+- [Słownik pojęć](../../glossary.md) – prompt injection
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#83 egress proxy (intent vs evidence)](https://github.com/lukaszFD/cyber-sentinel/issues/83) – kanał wyjścia jak w EchoLeak
+- Cyber Sentinel [#80 golden set z prompt injection](https://github.com/lukaszFD/cyber-sentinel/issues/80) – injection w treści niezaufanej
+- Cyber Sentinel [#73 Epic: Agent egress and non-human identities](https://github.com/lukaszFD/cyber-sentinel/issues/73) – egress i tożsamości agentów

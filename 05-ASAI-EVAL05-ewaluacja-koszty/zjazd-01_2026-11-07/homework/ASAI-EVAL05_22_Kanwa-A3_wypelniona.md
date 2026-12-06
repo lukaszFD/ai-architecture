@@ -116,3 +116,10 @@ Rekomendacja: ☐ GO ☐ GO WITH CONDITIONS ☐ PILOT ☐ REWORK ☐ PIVOT ☐ S
 **Z** założenie · **CD** częściowy dowód (źródło + ograniczenie) · **D** dowód (źródło, zakres, data). Zakreśl najsłabszy status w polu.
 
 > **Skąd to wiemy?**
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [EVAL05 · kanwa (szablon)](../ASAI-EVAL05_22_UCZ_Kanwa-A3_v11.20.md) – szablon
+- [EVAL05 · karta grupy](ASAI-EVAL05_21_Karta-Zjazd01_wypelniona.md) – karta grupy
+- [EVAL05 · opis use case grupy](ASAI-EVAL05_43_Opis-use-case_wypelniony.md) – opis use case grupy

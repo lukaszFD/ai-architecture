@@ -203,3 +203,13 @@ Proszę ściągnąć i zainstalować:
 7. Wybór modeli i dostępu; zarządzanie promptami; monitorowanie i obserwowalność; ewaluacja promptów; kontrola i optymalizacja kosztów; bezpieczeństwo LLM; nadzór i zarządzanie; wdrażanie i CI/CD.
 8. Interfejsy użytkownika, backend (serwis + SDK), narzędzia i dane, modele językowe; guardrails znajdują się w backendzie.
 9. Zalety: jedna abstrakcja dla wielu dostawców, gotowe funkcje (agenci, szablony promptów, structured output, RAG, pamięć), integracje obserwowalności (np. Langfuse). Wady: dodatkowa warstwa, więcej zależności, częste zmiany API, opóźnione wsparcie nowych funkcji dostawców.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [OPS07 · praca domowa: Cyber Sentinel](homework/praca-domowa-cyber-sentinel.md) – praca domowa: Cyber Sentinel
+- [OPS07 · wykład 2: wybór modelu](../zjazd-02_2026-11-21/konspekt-wybor-modelu-llm.md) – kolejny wykład
+- [GENAI02 · wykład 1: krajobraz GenAI](../../02-ASAI-GENAI02-rag-agenci/zjazd-01_2026-11-07/z_01_krajobraz_ai.md) – architektura i obserwowalność (GENAI02)
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#72 Epic: AI observability and evaluation](https://github.com/lukaszFD/cyber-sentinel/issues/72) – elementy LLMOps w projekcie
+- Cyber Sentinel [#75 audit attribution: prompt_sha256](https://github.com/lukaszFD/cyber-sentinel/issues/75) – prompt jako ruchomy element: atrybucja wersji

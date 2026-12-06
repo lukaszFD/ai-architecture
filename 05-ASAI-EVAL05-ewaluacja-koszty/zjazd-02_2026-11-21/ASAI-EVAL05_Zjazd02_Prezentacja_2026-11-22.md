@@ -154,3 +154,16 @@ Dwa pytania do waszej M1 – **„Skąd to wiemy?”**
 | Ilu z ilu, ile dziś | Przy ilu zmieniamy warunki i co wtedy zmieniamy |
 
 > Co musi być prawdą? Metryka i próg. Skąd to wiemy? Znacznik przy „ile dziś”.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · zjazd 1: hipoteza wartości](../zjazd-01_2026-11-07/ASAI-EVAL05%20Zjazd%201.md) – zjazd 1
+- [EVAL05 · system referencyjny](../zjazd-01_2026-11-07/ASAI-EVAL05_42_UCZ_System-referencyjny_v1.1.md) – system referencyjny
+- [GENAI02 · scenariusze testowe](../../02-ASAI-GENAI02-rag-agenci/zjazd-02_2026-11-21/homework/scenariusze-testowe.md) – kryteria tak / nie w praktyce (GENAI02)
+- [GENAI02 · wykład 1: krajobraz GenAI](../../02-ASAI-GENAI02-rag-agenci/zjazd-01_2026-11-07/z_01_krajobraz_ai.md) – metryki jakości odpowiedzi (GENAI02)
+- [Słownik pojęć](../../glossary.md) – Eval
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#76 Verdicts per wersja promptu](https://github.com/lukaszFD/cyber-sentinel/issues/76) – statystyki werdyktów per wersja promptu
+- Cyber Sentinel [#79 verdict review queue](https://github.com/lukaszFD/cyber-sentinel/issues/79) – rozbieżności Deep Recon vs AI jako miarka spoza systemu
+- Cyber Sentinel [#66 Deep Recon obniża 3/5 do 2/5](https://github.com/lukaszFD/cyber-sentinel/issues/66) – próg, który zmienia decyzję

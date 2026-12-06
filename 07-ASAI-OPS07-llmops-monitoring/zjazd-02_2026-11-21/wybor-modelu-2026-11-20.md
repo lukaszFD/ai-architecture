@@ -53,3 +53,9 @@ Oceny w skali 1–5; wynik ważony według wag z arkusza „Kryteria”.
 | 2 | Ollama:Bielik 11B | 3.5 | 1 | | | | | 3.5 |
 | | Claude-Haiku-5.5 | | 0 | | | | | |
 | | gemini-3.5-flash-lite | | 0 | | | | | |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [OPS07 · wykład 2: wybór modelu](konspekt-wybor-modelu-llm.md) – kryteria z wykładu
+- [OPS07 · cheatsheet wyboru modelu](cheatsheet-wybor-modelu.md) – ceny modeli

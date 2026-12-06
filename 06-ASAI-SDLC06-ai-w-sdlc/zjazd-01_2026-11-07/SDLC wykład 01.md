@@ -171,3 +171,12 @@ flowchart LR
 6. Manager porównuje swoje szacunki z faktycznym czasem zużytym na implementację. Jakie wnioski?
 7. Architekt pyta o realizację wymagań przygotowanych wcześniej, o użyte biblioteki, bezpieczeństwo, obsługę błędów.
 8. Deweloper odpowiada.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [SDLC06 · treść pracy domowej 1](homework/pracdom%2001.md) – treść pracy domowej
+- [SDLC06 · praca domowa 1: poziomy autonomii](homework/pracdom-01-odpowiedz.md) – odpowiedź
+- [SDLC06 · wykład 2: Minions i Dark Factory](../zjazd-02_2026-11-21/SDLC%20wykład%2002.md) – kolejny wykład
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#48 Epic: SDLC and testing](https://github.com/lukaszFD/cyber-sentinel/issues/48) – SDLC projektu: od PR do wdrożenia

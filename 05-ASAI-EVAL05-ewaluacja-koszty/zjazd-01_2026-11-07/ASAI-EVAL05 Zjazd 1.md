@@ -151,3 +151,11 @@ Dwa pytania do ich A2 i B3 – **„Skąd to wiemy?”**
 | Nasza hipoteza | Nasz największy znak zapytania |
 |---|---|
 | | założenie [Z] – wraca jako L6 |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · Trigger 01](ASAI-EVAL05_40_UCZ_Zjazd01-1-Trigger_v1.12.md) – zadanie przed zjazdem
+- [EVAL05 · Primer 01](ASAI-EVAL05_40_UCZ_Zjazd01-2-Primer_v2.33.md) – podsumowanie zjazdu
+- [EVAL05 · karta i kanwa (wersja robocza)](karta-i-kanwa.md) – karta i kanwa grupy
+- [PM04 · zjazd 1: czy projekt potrzebuje AI](../../04-ASAI-PM04-zarzadzanie-projektami/zjazd-01_2026-11-07/Zjazd_01_Prezentacja.md) – hipoteza wartości i kryterium stop (PM04)

@@ -43,3 +43,10 @@
 **Z** założenie · **CD** częściowy dowód (źródło + ograniczenie) · **D** dowód (źródło, zakres, data). Zakreśl najsłabszy status w polu.
 
 > **Skąd to wiemy?**
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · kanwa wzorcowa](ASAI-EVAL05_40_UCZ_Zjazd01-4-Kanwa-wzorcowa_v1.6.md) – wzór wypełnienia
+- [EVAL05 · kanwa grupy](homework/ASAI-EVAL05_22_Kanwa-A3_wypelniona.md) – kanwa grupy
+- [EVAL05 · karta (szablon)](ASAI-EVAL05_21_UCZ_Karta-strony-Zjazd01_v12.25.md) – karta (szablon)

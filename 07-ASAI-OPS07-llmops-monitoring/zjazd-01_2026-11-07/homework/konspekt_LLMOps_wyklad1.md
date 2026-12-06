@@ -203,3 +203,9 @@ Proszę ściągnąć i zainstalować:
 7. Wybór modeli i dostępu; zarządzanie promptami; monitorowanie i obserwowalność; ewaluacja promptów; kontrola i optymalizacja kosztów; bezpieczeństwo LLM; nadzór i zarządzanie; wdrażanie i CI/CD.
 8. Interfejsy użytkownika, backend (serwis + SDK), narzędzia i dane, modele językowe; guardrails znajdują się w backendzie.
 9. Zalety: jedna abstrakcja dla wielu dostawców, gotowe funkcje (agenci, szablony promptów, structured output, RAG, pamięć), integracje obserwowalności (np. Langfuse). Wady: dodatkowa warstwa, więcej zależności, częste zmiany API, opóźnione wsparcie nowych funkcji dostawców.
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [OPS07 · wykład 1: LLMOps](../konspekt_LLMOps_wyklad1.md) – ta sama treść w folderze zjazdu
+- [OPS07 · praca domowa: Cyber Sentinel](praca-domowa-cyber-sentinel.md) – praca domowa

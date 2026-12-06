@@ -121,3 +121,11 @@ Porażka 1. Po jednym wycieku danych spoza uprawnień wyłączamy agentowi dost�
 | Bartosz | A2 bez pogorszenia jakości | Propozycja: pomiar V0 i V3 na 30–50 pytaniach, sędzia + 10 odpowiedzi ręcznie. | [Z] |
 | Jaromir | B2 porażka 2 | Propozycja: odsetek fałszywych blokad kontroli wyjścia dla uprawnionych ról. | [Z] |
 | Piotr | A7 czego brakuje | Propozycja: recall Presidio na danych synt. i na ręcznie pisanych tekstach z odmianą nazwisk. | [Z] |
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [EVAL05 · karta (szablon)](../ASAI-EVAL05_21_UCZ_Karta-strony-Zjazd01_v12.25.md) – szablon
+- [EVAL05 · kanwa grupy](ASAI-EVAL05_22_Kanwa-A3_wypelniona.md) – kanwa grupy
+- [EVAL05 · opis use case grupy](ASAI-EVAL05_43_Opis-use-case_wypelniony.md) – opis use case grupy
+- [SEC08 · karta przypadku grupy](../../../08-ASAI-SEC08-security-governance/zjazd-01_2026-11-07/homework/08-teczka-grupa-SecurityAI.md) – ten sam przypadek w SEC08

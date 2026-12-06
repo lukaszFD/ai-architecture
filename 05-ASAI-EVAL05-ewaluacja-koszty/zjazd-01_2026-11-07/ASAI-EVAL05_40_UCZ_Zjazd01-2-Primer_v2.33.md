@@ -156,3 +156,11 @@ Cel ćwiczenia: nauczyć się dobrze formułować hipotezę wartości, oprzeć j
 - [ ] W treści karty nie ma nazwy organizacji, nazwisk z organizacji ani danych poufnych.
 
 **Kiedy praca się liczy:** w terminie i ze spełnioną listą kontrolną. **Zaliczenie semestru 1:** prace po zjazdach 1–5 i obecność na 4 z 5 zjazdów. **Informacja zwrotna:** krótka, dla każdej grupy, na Discordzie w wątku zjazdu 1.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · zjazd 1: hipoteza wartości](ASAI-EVAL05%20Zjazd%201.md) – zjazd 1
+- [EVAL05 · karta (szablon)](ASAI-EVAL05_21_UCZ_Karta-strony-Zjazd01_v12.25.md) – karta (szablon)
+- [EVAL05 · kanwa (szablon)](ASAI-EVAL05_22_UCZ_Kanwa-A3_v11.20.md) – kanwa (szablon)
+- [EVAL05 · opis use case (szablon)](ASAI-EVAL05_43_UCZ_Opis-use-case-szablon_v1.5.md) – opis use case (szablon)

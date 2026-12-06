@@ -826,3 +826,17 @@ flowchart LR
 - Materiały i nagranie: architekturaai.pl → Przedmioty → 02
 - Kanał przedmiotu na Discordzie: `#02-genai`
 - Na następne zajęcia: zrób pracę domową (testy), ocenimy pierwsze narzędzie.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · laboratorium 02](plan_laboratorium_02.md) – laboratorium 02
+- [GENAI02 · wykład 2: narzędzia](../zjazd-02_2026-11-21/z_02_narzedzia.md) – poprzedni wykład
+- [INT03 · Cyber Sentinel – building bloki agenta](../../03-ASAI-INT03-integracja-enterprise/zjazd-03_2026-12-05/cyber-sentinel-building-blocks.md) – bloki agenta rozpisane dla Cyber Sentinel
+- [GENAI02 · scenariusze testowe](../zjazd-02_2026-11-21/homework/scenariusze-testowe.md) – ocena asystenta (praca domowa 2)
+- [OPS07 · wykład 2: wybór modelu](../../07-ASAI-OPS07-llmops-monitoring/zjazd-02_2026-11-21/konspekt-wybor-modelu-llm.md) – wybór modelu
+- [SDLC06 · wykład 2: Minions i Dark Factory](../../06-ASAI-SDLC06-ai-w-sdlc/zjazd-02_2026-11-21/SDLC%20wykład%2002.md) – autonomia agentów w SDLC
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#41 Epic: Sentinel Engram](https://github.com/lukaszFD/cyber-sentinel/issues/41) – outer memory agenta
+- Cyber Sentinel [#42 Epic: Agentic development](https://github.com/lukaszFD/cyber-sentinel/issues/42) – pętla agenta z akceptacją człowieka
+- Cyber Sentinel [#80 golden set z prompt injection](https://github.com/lukaszFD/cyber-sentinel/issues/80) – zestaw testów do oceny agenta

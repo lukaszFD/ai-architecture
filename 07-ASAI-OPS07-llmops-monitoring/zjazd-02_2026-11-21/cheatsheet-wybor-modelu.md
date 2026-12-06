@@ -77,3 +77,11 @@ Na podstawie prezentacji „V12 vs 1.9 TDI… Jak wybierać modele LLM i zarząd
 ---
 
 *Ceny i nazwy modeli przepisane z prezentacji (stan: listopad 2026); przed decyzją zakupową sprawdź je w dokumentacji dostawców powyżej.*
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [OPS07 · wykład 2: wybór modelu](konspekt-wybor-modelu-llm.md) – wykład
+- [OPS07 · ocena kandydatów (selektor modeli)](wybor-modelu-2026-11-20.md) – ocena kandydatów
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#72 Epic: AI observability and evaluation](https://github.com/lukaszFD/cyber-sentinel/issues/72) – jedno źródło `AI_MODEL` i koszt tokenów

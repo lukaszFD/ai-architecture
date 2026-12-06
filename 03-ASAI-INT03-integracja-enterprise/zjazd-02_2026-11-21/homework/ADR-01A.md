@@ -77,3 +77,13 @@ Firma potrzebuje **szybkiej, dokładnej i powtarzalnej wyceny dla dealera**. Pom
   - Head of Platform – stabilność i awarie – nic nie odpytuje produkcyjnego ERP, chatbot można wyłączyć bez wpływu na wycenę.
   - CDO – jakość danych – wycena powstaje dopiero na uporządkowanym cenniku z właścicielem.
 - **Działania wymagane:** wskazanie właściciela cennika i reguł rabatowych (CCO i CFO), plan ujednolicenia rabatów (CCO), uporządkowanie katalogu produktów (CDO), projekt kalkulatora z udziałem przedstawicieli handlowców i dealerów, tak aby był co najmniej tak wygodny jak obecne arkusze (Dyrektor IT, P13).
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [INT03 · wykład 2: interesariusze i dług](../wyklad-2.md) – źródło zadania
+- [INT03 · persony interesariuszy](persony-interesariusze.md) – interesariusze decyzji
+- [INT03 · pryncypia i ład architektoniczny](../../zjazd-01_2026-11-07/pryncypia-i-lad-architektoniczny.md) – szablon ADR
+- [Słownik pojęć](../../../glossary.md) – ARB
+- [Cyber Sentinel × kurs – analiza powiązań](../../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#48 Epic: SDLC and testing](https://github.com/lukaszFD/cyber-sentinel/issues/48) – ADR w repozytorium projektu

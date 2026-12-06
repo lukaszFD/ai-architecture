@@ -318,3 +318,10 @@ Architekci nadal posługują się tu logicznymi, abstrakcyjnymi wzorcami z repoz
 1. **Zespoły projektowe (3–4 osoby)** – rejestracja grup na dedykowanym kanale Discord.
 2. **Definicja wybranego filaru frameworku** – każda grupa opisuje na Discordzie wylosowany obszar naszej firmy (dane, aplikacje, pryncypia i ład, komponenty architektoniczne).
 3. **Nice to have** – rozwinięcie cech i potencjalnych obiekcji 5 person w odniesieniu do wybranej branży.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [INT03 · wykład 2: interesariusze i dług](../zjazd-02_2026-11-21/wyklad-2.md) – kolejny wykład
+- [INT03 · pryncypia i ład architektoniczny](pryncypia-i-lad-architektoniczny.md) – pryncypia PGP
+- [INT03 · persony interesariuszy](../zjazd-02_2026-11-21/homework/persony-interesariusze.md) – persony warsztatowe

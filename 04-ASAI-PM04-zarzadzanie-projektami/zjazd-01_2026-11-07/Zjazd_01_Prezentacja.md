@@ -442,3 +442,12 @@ Pytanie między zjazdami, projekt z własnej firmy albo po prostu chęć pozosta
 Zostaw ten slajd na ekranie na pytania końcowe i wyjście z sali. „Jestem na LinkedInie – zaproście mnie, odpiszę. Sprawy kursu: mail uczelniany.” Oba adresy są klikalne w PDF i w trybie prezentacji.
 
 </details>
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · zjazd 1: hipoteza wartości](../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-01_2026-11-07/ASAI-EVAL05%20Zjazd%201.md) – hipoteza wartości (EVAL05)
+- [INT03 · wykład 2: interesariusze i dług](../../03-ASAI-INT03-integracja-enterprise/zjazd-02_2026-11-21/wyklad-2.md) – kiedy powiedzieć „nie”
+- [OPS07 · wykład 2: wybór modelu](../../07-ASAI-OPS07-llmops-monitoring/zjazd-02_2026-11-21/konspekt-wybor-modelu-llm.md) – build, buy, API a wybór modelu
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#78 AI inventory i kill criterion](https://github.com/lukaszFD/cyber-sentinel/issues/78) – kryterium stop jako kill criterion

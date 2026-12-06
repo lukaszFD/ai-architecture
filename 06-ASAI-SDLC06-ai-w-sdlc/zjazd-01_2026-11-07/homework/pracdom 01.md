@@ -98,4 +98,8 @@ Każdej z poniższych *user stories* przypisz jeden z poziomów autonomii AI. Po
 
   - Pozytywna weryfikacja wyników na zbiorze porównawczym obejmującym próbkę min. 10 000 historycznych szkód.
 
+## Powiązania
 
+- Przedmiot: [README](../../README.md)
+- [SDLC06 · praca domowa 1: poziomy autonomii](pracdom-01-odpowiedz.md) – odpowiedź
+- [SDLC06 · wykład 1: tryby pracy AI](../SDLC%20wykład%2001.md) – wykład

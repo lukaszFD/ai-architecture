@@ -746,3 +746,15 @@ Repozytorium: [github.com/pjatk-asai/asai-02-architektura-genai](https://github.
 - Materiały i nagranie: architekturaai.pl → Przedmioty → 02
 - Kanał przedmiotu na Discordzie: `#02-genai`
 - Na następne zajęcia: zrób pracę domową (testy), ocenimy pierwsze narzędzie.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · wykład 1: krajobraz GenAI](../zjazd-01_2026-11-07/z_01_krajobraz_ai.md) – poprzedni wykład
+- [GENAI02 · wykład 3: agenci AI](../zjazd-02_2026-12-06/z_03_Agenci_ai.md) – kolejny wykład
+- [GENAI02 · prompty z wykładu 2](prompty_z_wykladu.md) – prompty z wykładu
+- [GENAI02 · praca domowa 2 (testy asystenta)](homework/README.md) – praca domowa 2
+- [SDLC06 · wykład 2: Minions i Dark Factory](../../06-ASAI-SDLC06-ai-w-sdlc/zjazd-02_2026-11-21/SDLC%20wykład%2002.md) – skille i narzędzia agentów kodujących
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#85 skille verify-deployment](https://github.com/lukaszFD/cyber-sentinel/issues/85) – skille Claude w repozytorium projektu
+- Cyber Sentinel [#80 golden set z prompt injection](https://github.com/lukaszFD/cyber-sentinel/issues/80) – kryteria sukcesu przed testami agenta

@@ -41,3 +41,12 @@ Projekt cały czas rozwijam (aktualnie wersja **v2.3.0**) i dodaję kolejne funk
 - Architektura: https://lukaszfd.github.io/cyber-sentinel/architecture/
 - Repozytorium: https://github.com/lukaszFD/cyber-sentinel
 - Workflowy n8n (AI pipeline): https://github.com/lukaszFD/cyber-sentinel/tree/main/config/n8n/workflows
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [OPS07 · wykład 1: LLMOps](../konspekt_LLMOps_wyklad1.md) – wykład 1
+- [INT03 · Cyber Sentinel – building bloki agenta](../../../03-ASAI-INT03-integracja-enterprise/zjazd-03_2026-12-05/cyber-sentinel-building-blocks.md) – bloki agenta Cyber Sentinel
+- [Cyber Sentinel × kurs – analiza powiązań](../../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa powiązań kursu z backlogiem
+- Cyber Sentinel [#72 Epic: AI observability and evaluation](https://github.com/lukaszFD/cyber-sentinel/issues/72) – monitoring, ewaluacja i koszty AI
+- Cyber Sentinel [#75 audit attribution: prompt_sha256](https://github.com/lukaszFD/cyber-sentinel/issues/75) – wersja promptu przy każdym werdykcie

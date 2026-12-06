@@ -116,3 +116,10 @@ Porażka 1. Po jednej takiej szkodzie wyłączamy automatyczne przekazywanie rut
 | osoba B | A5 czas nadania pilności | Propozycja: pomiar 30 zgłoszeń u 3 osób. Potwierdza kierownik 1. linii. | [Z] |
 | osoba C | A6 kto może zablokować | Propozycja: rozmowa z inspektorem danych. Potwierdza osoba A. | [Z] |
 | osoba D | B2 porażka 2 | Propozycja: ankieta wśród 1. linii. Potwierdza osoba B. | [Z] |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · system referencyjny](ASAI-EVAL05_42_UCZ_System-referencyjny_v1.1.md) – opisywany system
+- [EVAL05 · karta (szablon)](ASAI-EVAL05_21_UCZ_Karta-strony-Zjazd01_v12.25.md) – szablon
+- [EVAL05 · kanwa wzorcowa](ASAI-EVAL05_40_UCZ_Zjazd01-4-Kanwa-wzorcowa_v1.6.md) – kanwa wzorcowa

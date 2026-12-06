@@ -86,3 +86,14 @@ O blokadzie decyduje próg VirusTotal, nie werdykt AI. Domeny z VT 5–9 są blo
 | Baza wiedzy | Planowana (RAG-B, Engram MCP) |
 
 Dziś Cyber Sentinel jest bliżej pipeline'u z LLM niż pełnego agenta: przepływ jest stały, score liczy rule engine, a agent ma jedno narzędzie i może korygować wynik o jeden punkt. Pamięć długoterminowa już działa. Brakuje autonomii agenta (wybór narzędzi i akcji w runie) oraz bazy wiedzy.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [GENAI02 · wykład 3: agenci AI](../../02-ASAI-GENAI02-rag-agenci/zjazd-02_2026-12-06/z_03_Agenci_ai.md) – bloki agenta z wykładu
+- [OPS07 · praca domowa: Cyber Sentinel](../../07-ASAI-OPS07-llmops-monitoring/zjazd-01_2026-11-07/homework/praca-domowa-cyber-sentinel.md) – opis projektu dla LLMOps
+- [SEC08 · zajęcia 3: granice zaufania](../../08-ASAI-SEC08-security-governance/zjazd-02_2026-11-21/08-zaj03-prezentacja.md) – guardrails i granice zaufania
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa powiązań kursu z backlogiem
+- Cyber Sentinel [#41 Epic: Sentinel Engram](https://github.com/lukaszFD/cyber-sentinel/issues/41) – outer memory: graf CTI
+- Cyber Sentinel [#42 Epic: Agentic development](https://github.com/lukaszFD/cyber-sentinel/issues/42) – kolejni agenci
+- Cyber Sentinel [#83 egress proxy (intent vs evidence)](https://github.com/lukaszFD/cyber-sentinel/issues/83) – kontrola tego, co wychodzi z n8n

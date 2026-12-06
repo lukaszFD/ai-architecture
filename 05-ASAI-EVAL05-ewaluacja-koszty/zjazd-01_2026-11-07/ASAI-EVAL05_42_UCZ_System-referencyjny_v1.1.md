@@ -31,3 +31,12 @@ Opis systemu referencyjnego, na którym prowadzący pokazuje każdą sekcję kar
 **Przypadek trudny.**
 
 > Od wczoraj przecieka dach nad sypialnią, na razie podstawiłam miskę. Mąż jest za granicą, wraca za dwa tygodnie, wtedy obejrzy.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · karta wzorcowa](ASAI-EVAL05_40_UCZ_Zjazd01-3-Karta-wzorcowa_v1.17.md) – karta wzorcowa
+- [EVAL05 · kanwa wzorcowa](ASAI-EVAL05_40_UCZ_Zjazd01-4-Kanwa-wzorcowa_v1.6.md) – kanwa wzorcowa
+- [EVAL05 · zjazd 2: co znaczy dobra jakość](../zjazd-02_2026-11-21/ASAI-EVAL05_Zjazd02_Prezentacja_2026-11-22.md) – system referencyjny na zjeździe 2
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#79 verdict review queue](https://github.com/lukaszFD/cyber-sentinel/issues/79) – Deep Recon jako punkt odniesienia dla werdyktu głównego agenta

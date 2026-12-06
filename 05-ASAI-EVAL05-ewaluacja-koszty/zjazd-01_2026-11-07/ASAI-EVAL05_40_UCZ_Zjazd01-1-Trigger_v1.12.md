@@ -46,3 +46,9 @@ Nie musisz nic zapisywać. Na zajęciach zaczniemy od pytania 2.
 - Pracujemy w grupach po 4 osoby. Grupy ułożymy na miejscu.
 
 Materiały przedmiotu, w tym strony karty i Primery, znajdziesz na stronie architekturaai.pl/przedmioty/05.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · zjazd 1: hipoteza wartości](ASAI-EVAL05%20Zjazd%201.md) – zjazd 1
+- [EVAL05 · Primer 01](ASAI-EVAL05_40_UCZ_Zjazd01-2-Primer_v2.33.md) – podsumowanie po zjeździe

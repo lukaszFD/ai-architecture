@@ -25,3 +25,9 @@ Jedna strona przed kartą. Opisujecie system i stan dziś, bez oceny. Przy liczb
 | 9 | Przypadek typowy | Jeden konkretny przykład wejścia, np. treść jednego maila, a nie „maile od klientów”. | … |
 | 10 | Przypadek trudny | Jeden konkretny przykład, na którym system łatwo się pomyli albo pomyłka dużo kosztuje. | … |
 | 11 | Czego nie wiemy | 2–3 niewiadome i kto może je potwierdzić. | … |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [EVAL05 · opis use case grupy](homework/ASAI-EVAL05_43_Opis-use-case_wypelniony.md) – opis use case grupy
+- [EVAL05 · Primer 01](ASAI-EVAL05_40_UCZ_Zjazd01-2-Primer_v2.33.md) – praca domowa 1

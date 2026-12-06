@@ -444,3 +444,12 @@ Odrzucone i wycofane ADR pozostają w rejestrze, aby nie wracać do tych samych 
 | **Lead Enterprise Architect** | „Żadnych kolejnych obejść.” | Rejestr ADR, ewidencja odstępstw i długu, przegląd zgodności po wdrożeniu. |
 | **Head of Platform** | „Kto odbierze alarm o 3 w nocy?” | Obowiązkowa opinia, plan wycofania i osoba przyjmująca awarie jako warunek zatwierdzenia, prawo wstrzymania. |
 | **Chief Data Officer** | „Skąd dane i kto za nie odpowiada?” | Obowiązkowa opinia przy sprawach danych, pole „Dane i know-how” w ADR, P8–P11. |
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [INT03 · wykład 1: Enterprise Architecture](wyklad-1-v2.md) – wykład, do którego są pryncypia
+- [INT03 · ADR-01A](../zjazd-02_2026-11-21/homework/ADR-01A.md) – ADR według szablonu z części 2
+- [INT03 · persony interesariuszy](../zjazd-02_2026-11-21/homework/persony-interesariusze.md) – persony PGP
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#48 Epic: SDLC and testing](https://github.com/lukaszFD/cyber-sentinel/issues/48) – `docs/adr/` i notatka STRIDE dla większych zmian

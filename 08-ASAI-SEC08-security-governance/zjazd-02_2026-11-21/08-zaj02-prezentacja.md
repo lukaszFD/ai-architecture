@@ -105,3 +105,15 @@ flowchart LR
 - **Korzystanie z AI** – wolno. W wiadomości z pracą piszecie, jakie narzędzie i do czego. Zasady są przypięte na Discordzie.
 
 > **Dwie prace, jeden termin:** to pierwsza z dwóch dzisiejszych prac. Drugą, na karcie zajęć 3, dostaniecie o 17:00. Każda daje osobny punkt.
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [SEC08 · zajęcia 1: asystent pracownika](../zjazd-01_2026-11-07/Zaj_01_slajdy.md) – poprzednie zajęcia
+- [SEC08 · zajęcia 3: granice zaufania](08-zaj03-prezentacja.md) – kolejne zajęcia
+- [SEC08 · karta G1 (szablon)](homework/08-zaj2-bramka-G1.md) – karta zajęć 2
+- [SEC08 · karta G1 grupy 3](homework/08-zaj2-bramka-G1-grupa3.md) – karta grupy 3
+- [Słownik pojęć](../../glossary.md) – bramki G0–G4, RACI, rejestr AI, trzy linie
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#78 AI inventory i kill criterion](https://github.com/lukaszFD/cyber-sentinel/issues/78) – rejestr AI i kill criterion
+- Cyber Sentinel [#84 inwentaryzacja NHI](https://github.com/lukaszFD/cyber-sentinel/issues/84) – właściciel i zakres tożsamości technicznych

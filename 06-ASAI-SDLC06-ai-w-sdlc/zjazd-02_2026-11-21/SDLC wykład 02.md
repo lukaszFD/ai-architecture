@@ -166,3 +166,14 @@ Zrzut ekranu ze strony projektu:
 ---
 
 Kontakt: kluks@pjwstk.edu.pl
+
+## Powiązania
+
+- Przedmiot: [README](../README.md)
+- [SDLC06 · wykład 1: tryby pracy AI](../zjazd-01_2026-11-07/SDLC%20wykład%2001.md) – poprzedni wykład
+- [SDLC06 · treść pracy domowej 2](homework/pracdom%2002.md) – treść pracy domowej
+- [SDLC06 · praca domowa 2: Minions w SDLC](homework/pracdom-02-odpowiedz.md) – odpowiedź
+- [GENAI02 · wykład 3: agenci AI](../../02-ASAI-GENAI02-rag-agenci/zjazd-02_2026-12-06/z_03_Agenci_ai.md) – architektura agentów (GENAI02)
+- [Cyber Sentinel × kurs – analiza powiązań](../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#48 Epic: SDLC and testing](https://github.com/lukaszFD/cyber-sentinel/issues/48) – jedna bramka od PR do wdrożenia
+- Cyber Sentinel [#85 skille verify-deployment](https://github.com/lukaszFD/cyber-sentinel/issues/85) – skille weryfikujące wdrożenie

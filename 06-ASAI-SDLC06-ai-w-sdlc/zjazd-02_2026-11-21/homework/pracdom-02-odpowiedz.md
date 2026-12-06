@@ -145,3 +145,14 @@ flowchart TD
 
 - [Minions: Stripe's one-shot, end-to-end coding agents](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)
 - [Minions – Part 2 (blueprints, Toolshed, feedback loop)](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2)
+
+## Powiązania
+
+- Przedmiot: [README](../../README.md)
+- [SDLC06 · treść pracy domowej 2](pracdom%2002.md) – treść zadania
+- [SDLC06 · wykład 2: Minions i Dark Factory](../SDLC%20wykład%2002.md) – case study Stripe Minions
+- [Słownik pojęć](../../../glossary.md) – Minion, Blueprint, Devbox, Toolshed, Shift-left
+- [Cyber Sentinel × kurs – analiza powiązań](../../../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – mapa kurs ↔ backlog
+- Cyber Sentinel [#68 Renovate dla obrazów](https://github.com/lukaszFD/cyber-sentinel/issues/68) – automatyczne podbicia zależności jak blueprint `dep-cve-bump`
+- Cyber Sentinel [#67 pre-deploy gate: Trivy](https://github.com/lukaszFD/cyber-sentinel/issues/67) – skan obrazów przed wdrożeniem
+- Cyber Sentinel [#60 pre-commit](https://github.com/lukaszFD/cyber-sentinel/issues/60) – shift-left feedback
