@@ -1,1 +1,17 @@
 .idea/
+
+# Documents: only their .md conversions go to git (see skill konwersja-do-md)
+*.pdf
+*.PDF
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+*.odt
+*.odp
+*.ods
+*.rtf
+# Office lock files
+~$*

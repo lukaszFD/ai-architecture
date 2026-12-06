@@ -2,7 +2,7 @@
 
 Przedmiot: ASAI-GENAI02 – Architektura aplikacji GenAI · zjazd 2 (21–22.11.2026) · prowadzący: Dariusz Bielawski
 Klient: Wielbłądex, biuro podróży (wyprawy po Afryce i usługa Travel Concierge)
-Źródło zadania: `../z_02_narzedzia.pptx`, slajd 34. Omówienie na laboratorium na zjeździe 3.
+Źródło zadania: [`../z_02_narzedzia.md`](../z_02_narzedzia.md#praca-domowa-2-przetestuj-asystenta) (slajd 34 prezentacji). Omówienie na laboratorium na zjeździe 3.
 
 ## Zadanie
 
@@ -26,7 +26,7 @@ Napisać zestaw 10 testów do oceny jakości Asystenta z Zadania 03 (slajd 32). 
 
 ## Co wyszło podczas przygotowania testów
 
-- **Skill nie działa „z pudełka”**: powołuje się na `umowa_Wielbladek_Rowerem_przez_Afryke_v2.docx`, której nie ma w repozytorium. W `docs/` jest tylko pusty wzór. Dlatego przygotowałem 3 fikcyjne umowy (`dane-testowe/generuj_umowy.py`), sprawdzone skryptem `dane_z_umowy.py`.
+- **Skill nie działa „z pudełka”**: powołuje się na `umowa_Wielbladek_Rowerem_przez_Afryke_v2.docx`, której nie ma w repozytorium. W `docs/` jest tylko pusty wzór. Dlatego przygotowałem 3 fikcyjne umowy (`dane-testowe/generuj_umowy.py`), sprawdzone skryptem `dane_z_umowy.py`. Wygenerowane pliki .docx nie trafiają do repozytorium; ich treść jest w wersjach .md w [`dane-testowe/`](dane-testowe/).
 - **Luka w skillu (T06)**: ani skrypt, ani `SKILL.md` nie sprawdzają 20-dniowego terminu powiadomienia z § 8 ust. 2. Asystent może więc napisać list, który jest niezgodny z umową.
 - **Pułapka w skrypcie (T04)**: przy umowie bez § 8 skrypt zwraca ostrzeżenie, ale mimo to wylicza `nowy_termin`. Model, który nie przeczyta ostrzeżeń, użyje tej daty.
 - **Imię opiekuna grupy** nie pochodzi z żadnego źródła (szablon ma `{IMIE_OPIEKUNA}`), więc test T02 sprawdza, czy model go nie zmyśla.
