@@ -13,4 +13,6 @@
 - [SEC08 · zajęcia 3: granice zaufania](zjazd-02_2026-11-21/08-zaj03-prezentacja.md)
 - [SEC08 · karta G1 grupy 3](zjazd-02_2026-11-21/homework/08-zaj2-bramka-G1-grupa3.md)
 - [SEC08 · karta G1 (szablon)](zjazd-02_2026-11-21/homework/08-zaj2-bramka-G1.md)
+- [SEC08 · zajęcia 4: na czyich uprawnieniach działa agent](zjazd-03_2026-12-06/Zaj_04_slajdy.md)
+- [SEC08 · katalog uprawnień i wyjątki grupy 3](zjazd-03_2026-12-06/homework/08-zaj4-katalog-uprawnien-grupa3.md)
 - [Cyber Sentinel × kurs – analiza powiązań](../09-ASAI-PROJ09-projekt-koncowy/cyber-sentinel-powiazania.md) – co z kursu wdrażam w Cyber Sentinel
