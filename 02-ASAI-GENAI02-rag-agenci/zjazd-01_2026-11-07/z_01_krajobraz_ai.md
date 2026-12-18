@@ -689,7 +689,7 @@ Atrybuty: `gen_ai.request.model` · `gen_ai.usage.input_tokens` · `gen_ai.usage
 ## Powiązania
 
 - Przedmiot: [README](../README.md)
-- [GENAI02 · praca domowa 1 (ankieta)](README.md) – praca domowa 1 z tego wykładu
+- [GENAI02 · praca domowa 1 (ankieta)](homework/README.md) – praca domowa 1 z tego wykładu
 - [GENAI02 · wykład 2: narzędzia](../zjazd-02_2026-11-21/z_02_narzedzia.md) – kolejny wykład
 - [OPS07 · wykład 1: LLMOps](../../07-ASAI-OPS07-llmops-monitoring/zjazd-01_2026-11-07/konspekt_LLMOps_wyklad1.md) – architektura aplikacji LLM i obserwowalność
 - [EVAL05 · zjazd 2: co znaczy dobra jakość](../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-02_2026-11-21/ASAI-EVAL05_Zjazd02_Prezentacja_2026-11-22.md) – metryki jakości odpowiedzi

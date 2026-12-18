@@ -24,6 +24,6 @@ Napisać prompt, który zleci agentowi AI zakodowanie ankiety online: o czym mar
 
 ## Powiązania
 
-- Przedmiot: [README](../README.md)
-- [GENAI02 · wykład 1: krajobraz GenAI](z_01_krajobraz_ai.md) – źródło zadania (praca domowa 1)
-- [EVAL05 · zjazd 1: hipoteza wartości](../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-01_2026-11-07/ASAI-EVAL05%20Zjazd%201.md) – hipoteza wartości dla ankiety
+- Przedmiot: [README](../../README.md)
+- [GENAI02 · wykład 1: krajobraz GenAI](../z_01_krajobraz_ai.md) – źródło zadania (praca domowa 1)
+- [EVAL05 · zjazd 1: hipoteza wartości](../../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-01_2026-11-07/ASAI-EVAL05%20Zjazd%201.md) – hipoteza wartości dla ankiety

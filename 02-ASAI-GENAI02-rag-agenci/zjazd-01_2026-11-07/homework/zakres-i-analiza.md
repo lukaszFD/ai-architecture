@@ -59,7 +59,7 @@ Jedna strona dla właściciela biura:
 
 ## Powiązania
 
-- Przedmiot: [README](../README.md)
+- Przedmiot: [README](../../README.md)
 - [GENAI02 · praca domowa 1 (ankieta)](README.md) – praca domowa
 - [GENAI02 · prompt ankiety](prompt.md) – prompt, który zbiera te dane
-- [SEC08 · karta przypadku grupy](../../08-ASAI-SEC08-security-governance/zjazd-01_2026-11-07/homework/08-teczka-grupa-SecurityAI.md) – dane osobowe i minimalizacja w karcie przypadku
+- [SEC08 · karta przypadku grupy](../../../08-ASAI-SEC08-security-governance/zjazd-01_2026-11-07/homework/08-teczka-grupa-SecurityAI.md) – dane osobowe i minimalizacja w karcie przypadku
