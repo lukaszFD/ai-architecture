@@ -243,7 +243,7 @@ Slajd 27: po poprawkach skilla testujemy na zbiorze, którego nie używaliśmy p
 
 - Przedmiot: [README](../../README.md)
 - [GENAI02 · praca domowa 2 (testy asystenta)](README.md) – opis pracy domowej
-- [GENAI02 · wykład 3: agenci AI](../../zjazd-02_2026-12-06/z_03_Agenci_ai.md) – ocena agenta i plan testów
+- [GENAI02 · wykład 3: agenci AI](../../zjazd-03_2026-12-06/z_03_Agenci_ai.md) – ocena agenta i plan testów
 - [EVAL05 · zjazd 2: co znaczy dobra jakość](../../../05-ASAI-EVAL05-ewaluacja-koszty/zjazd-02_2026-11-21/ASAI-EVAL05_Zjazd02_Prezentacja_2026-11-22.md) – metryka i próg decyzji
 - [OPS07 · wykład 1: LLMOps](../../../07-ASAI-OPS07-llmops-monitoring/zjazd-01_2026-11-07/konspekt_LLMOps_wyklad1.md) – niedeterministyczny wynik (pass^k)
 - [SEC08 · zajęcia 3: granice zaufania](../../../08-ASAI-SEC08-security-governance/zjazd-02_2026-11-21/08-zaj03-prezentacja.md) – polecenie w dokumencie (T10)
