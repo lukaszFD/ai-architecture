@@ -63,10 +63,15 @@ Przedmioty: `01-ASAI-LLM01` fundamenty LLM · `02-ASAI-GENAI02` RAG/agenci · `0
   - nagłówek: przedmiot, zjazd, prowadzący, źródło zadania (plik i nr slajdu),
   - treść zadania w 1–2 zdaniach,
   - tabela „Do oddania”: każdy plik lub folder z pracy + jedno krótkie zdanie, co się w nim znajduje,
-  - wnioski i uwagi z przygotowania (np. braki w materiałach prowadzącego).
-- Na koniec generowania pracy domowej wypisz w odpowiedzi (NIE zapisuj w żadnym pliku) gotową wiadomość do prowadzącego:
-  - „Dzień dobry,”, jedno zdanie, co przesyłam (przedmiot, nr i tytuł pracy, slajd), `Link do repozytorium: [LINK]`,
-  - lista zawartości folderu `homework/`: po jednym krótkim zdaniu na plik,
+  - wnioski i uwagi z przygotowania (np. braki w materiałach prowadzącego),
+  - link do folderu pracy w repozytorium: `https://github.com/lukaszFD/ai-architecture/tree/main/<przedmiot>/<zjazd>/homework`.
+- Praca domowa zawsze zawiera linki do repozytorium (README i wiadomość do prowadzącego), nigdy placeholder `[LINK]`.
+- Na koniec generowania pracy domowej przygotuj gotową wiadomość do prowadzącego, zapisz ją w `.tmp/` (folder w `.gitignore`,
+  nie trafia do repo) i wypisz ją też w odpowiedzi:
+  - nazwa pliku: `<KOD>_zjazd-<NN>_<data>.md`, np. `.tmp/OPS07_zjazd-03_2026-12-06.md` (kod przedmiotu i folder zjazdu),
+  - „Dzień dobry,”, jedno zdanie, co przesyłam (przedmiot, nr i tytuł pracy, slajd),
+    `Link do repozytorium: <link do folderu homework/ na GitHubie>`,
+  - lista zawartości folderu `homework/`: po jednym krótkim zdaniu na plik, każdy plik jako link do GitHuba,
   - 1–2 zdania o najważniejszych uwagach (jeśli są),
   - „Pozdrawiam,” i podpis: Łukasz Dejko.
 

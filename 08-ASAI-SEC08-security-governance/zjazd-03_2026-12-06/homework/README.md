@@ -3,6 +3,7 @@
 Przedmiot: ASAI-SEC08 – Security, AI governance i EU AI Act jako wymagania dla IT · zjazd 3 (6.12.2026) · prowadzący: Marek Spyrzewski
 Grupa 3 · przypadek AI-G3-01: asystent wiedzy firmowej z kontrolą uprawnień agenta (asystent serwisanta)
 Źródło zadania: [`../Zaj_04_slajdy.md`](../Zaj_04_slajdy.md#praca-domowa-po-zajęciach-4-katalog-i-wyjątki-1657–1700) (slajd 13 prezentacji `Zaj_04_slajdy.pptx`). Termin: sobota 9.01.2027, 23:59, Discord.
+Link do repozytorium: https://github.com/lukaszFD/ai-architecture/tree/main/08-ASAI-SEC08-security-governance/zjazd-03_2026-12-06/homework
 
 ## Zadanie
 

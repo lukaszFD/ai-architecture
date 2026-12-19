@@ -99,3 +99,5 @@ Jak znaleźć powiązania:
 3. Sprawdź, czy sekcja „Powiązania” istnieje i czy każdy link względny wskazuje istniejący plik `.md`.
 4. W odpowiedzi podaj: ścieżkę nowego pliku, powiązania (w tym z Cyber Sentinel), co przepisano z obrazów, co pominięto i jakie błędy znaleziono w oryginale.
 5. Nie commituj bez prośby.
+6. Jeśli prezentacja zadaje pracę domową i użytkownik prosi o jej zrobienie, dalej użyj skilla `praca-domowa`
+   (README z linkiem do repozytorium i wiadomość do prowadzącego w `.tmp/`).
