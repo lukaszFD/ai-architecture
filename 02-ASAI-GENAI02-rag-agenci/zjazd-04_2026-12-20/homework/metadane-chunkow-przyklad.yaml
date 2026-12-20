@@ -1,0 +1,172 @@
+# Example chunks for the Wielbłądex knowledge base (homework 4).
+# Shows the metadata schema from podzial-i-wersjonowanie.md on real documents
+# from the course repo. Dates, hashes and version numbers are illustrative.
+
+index_version: idx-2026-12-emb-v1
+chunking:
+  target_tokens: [150, 500]
+  split_long_units_above_tokens: 800
+  overlap: {prose: 0.15, faq: 0, contract: 0, tables: 0}
+  contextual_header: true          # document › section › subsection + version, embedded with the text
+  retrieval: hybrid                # embeddings + BM25
+  default_filter: {status: aktywny}
+
+authority:                         # 1 = highest; used when chunks contradict each other
+  umowa: 1
+  owu_ubezpieczenia: 1
+  regulamin: 2
+  rabaty: 2
+  procedura: 2
+  wizy: 2
+  zdrowie: 2
+  program: 3
+  karta_wycieczki: 3
+  faq: 4
+  przewodnik: 4
+  marketing: 6
+
+chunks:
+
+  # 1. FAQ: one question with its answer = one chunk
+  - chunk_id: faq@2027.2#q34
+    doc_id: faq
+    wersja: "2027.2"
+    typ: faq
+    sciezka: "FAQ › 6. Odwołanie lub przesunięcie wycieczki przez organizatora › 34"
+    pytanie: "Czy organizator może przesunąć termin zamiast odwołać wyjazd?"
+    dostep: klient
+    status: aktywny
+    obowiazuje_od: 2026-11-01
+    obowiazuje_do: null
+    autorytet: 4
+    zrodlo: docs/wielbladex_faq.docx
+    hash_tresci: "sha256:3f1c…"
+    wlasciciel: obsluga-klienta
+    odwolania: ["umowa-wzor#par-08"]   # FAQ defers to the contract
+    tekst: |
+      [FAQ (v2027.2) › Odwołanie lub przesunięcie › 34. Czy organizator może przesunąć termin?]
+      …
+
+  # 2. Contract template: one paragraph = one chunk, every template version is kept
+  - chunk_id: umowa-wzor@2#par-08
+    doc_id: umowa-wzor
+    wersja: "2"
+    typ: umowa
+    sciezka: "Umowa – wzór › § 8 Przesunięcie terminu imprezy"
+    dostep: klient
+    status: aktywny
+    obowiazuje_od: 2026-10-01
+    obowiazuje_do: null
+    autorytet: 1
+    zrodlo: docs/wielbladex_umowa_wzor.docx
+    hash_tresci: "sha256:9a07…"
+    wlasciciel: dzial-prawny
+    odwolania: ["umowa-wzor#par-02", "umowa-wzor#par-07-ust-4"]
+    tekst: |
+      [Umowa – wzór v2 (obowiązuje od 2026-10-01) › § 8 Przesunięcie terminu imprezy]
+      Jeżeli na 30 dni przed rozpoczęciem Imprezy liczba zgłoszeń jest mniejsza niż minimalna…
+
+  # Version 1 of the template has no § 8. It stays archived but searchable for
+  # customers whose booking says wersja_wzoru_umowy = 1.
+  - chunk_id: umowa-wzor@1#par-07
+    doc_id: umowa-wzor
+    wersja: "1"
+    typ: umowa
+    sciezka: "Umowa – wzór › § 7 Zmiany i rezygnacja"
+    dostep: klient
+    status: archiwalny
+    obowiazuje_od: 2026-03-01
+    obowiazuje_do: 2026-09-30
+    autorytet: 1
+    zrodlo: docs/wielbladex_umowa_wzor.docx@git:<commit v1>
+    hash_tresci: "sha256:51be…"
+    wlasciciel: dzial-prawny
+    tekst: |
+      [Umowa – wzór v1 (obowiązywała 2026-03-01 – 2026-09-30) › § 7 Zmiany i rezygnacja]
+      …
+
+  # 3. Trip programme: parent (overview) + children (2–3 days each), price table excluded
+  - chunk_id: program-rowerem@2027.1#przeglad
+    doc_id: program-rowerem
+    wersja: "2027.1"
+    typ: program
+    trasa: rowerem-przez-afryke
+    kraj: [ZA, BW, ZM]
+    sciezka: "Program › Rowerem przez Afrykę › Przegląd trasy"
+    dostep: klient
+    status: aktywny
+    obowiazuje_od: 2027-01-01
+    obowiazuje_do: 2027-12-31
+    autorytet: 3
+    zrodlo: docs/wielbladex_plany_wycieczek.md#row
+    wlasciciel: produkt
+    tekst: |
+      [Program › Rowerem przez Afrykę (v2027.1) › Przegląd trasy]
+      14 dni (warianty 14 / 21 / 28), ok. 300–350 km na rowerze, kondycja średnia, maj–październik…
+
+  - chunk_id: program-rowerem@2027.1#dni-04-06
+    parent_id: program-rowerem@2027.1#przeglad
+    doc_id: program-rowerem
+    wersja: "2027.1"
+    typ: program
+    trasa: rowerem-przez-afryke
+    kraj: [BW]
+    sciezka: "Program › Rowerem przez Afrykę › Plan dzień po dniu › Dni 4–6"
+    dostep: klient
+    status: aktywny
+    obowiazuje_od: 2027-01-01
+    obowiazuje_do: 2027-12-31
+    autorytet: 3
+    zrodlo: docs/wielbladex_plany_wycieczek.md#row
+    wlasciciel: produkt
+    tekst: |
+      [Program › Rowerem przez Afrykę (v2027.1) › Dni 4–6]
+      Dzień 4 – Granica w Pont Drift – Mashatu. … Dzień 6 – Serowe – Khama Rhino Sanctuary. …
+
+  # 4. Visas: one country × one topic, short review deadline
+  - chunk_id: wizy-zm@2026-12#wiza
+    doc_id: wizy-zm
+    wersja: "2026-12"
+    typ: wizy
+    kraj: [ZM]
+    sciezka: "Wizy › Zambia"
+    dostep: klient
+    status: aktywny
+    obowiazuje_od: 2026-12-15
+    obowiazuje_do: null
+    przeglad_do: 2027-01-15     # after this date the chunk is flagged as stale
+    autorytet: 2
+    zrodlo: "https://www.gov.pl/web/dyplomacja/zambia (sprawdzono 2026-12-15)"
+    wlasciciel: travel-concierge
+    tekst: |
+      [Wizy › Zambia (sprawdzono 2026-12-15, źródło: gov.pl)]
+      …
+
+  # 5. Internal procedure: visible to staff only; the filter is applied in the query, not in the prompt
+  - chunk_id: procedura-przesuniecie@3#powiadomienie
+    doc_id: procedura-przesuniecie
+    wersja: "3"
+    typ: procedura
+    sciezka: "Procedura › Zmiana terminu › Powiadomienie klienta"
+    dostep: pracownik
+    status: aktywny
+    obowiazuje_od: 2026-10-01
+    obowiazuje_do: null
+    autorytet: 2
+    zrodlo: docs/wielbladex-listy-klientow/REGULAMIN.md
+    wlasciciel: obsluga-klienta
+    odwolania: ["umowa-wzor#par-08"]
+    tekst: |
+      [Procedura › Zmiana terminu (v3) › Powiadomienie klienta]
+      Powiadomienie na trwałym nośniku, najpóźniej 20 dni przed pierwotną datą rozpoczęcia…
+
+# Not in the vector index – served by read-only MCP tools instead
+tools:
+  - name: wycena
+    source: wielbladex_cennik_wycieczek.xlsx -> SQL table cennik_2027
+    args: [trasa, dni, wyzywienie, osoby, poziom_lojalnosciowy, data_rezerwacji]
+  - name: rezerwacja_klienta
+    returns: [numer_rezerwacji, trasa, termin, wersja_wzoru_umowy, data_zawarcia, status_wplat]
+    access: own booking only, after identity check; e-mail and phone masked
+  - name: wolne_miejsca
+    args: [trasa, termin]

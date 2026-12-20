@@ -1,12 +1,13 @@
 ---
 name: konwersja-do-md
-description: Konwertuje każdy wklejony lub dodany do folderu przedmiotu plik inny niż .md (pdf, docx, doc, pptx, ppt, xlsx, xls, odt, odp, ods, rtf) na plik Markdown obok oryginału. Użyj zawsze, gdy użytkownik wkleja, dodaje lub wskazuje taki plik (prezentację, materiał od prowadzącego, pracę domową) albo prosi o konwersję do .md. Do każdego pliku .md tworzy też powiązania (linki do innych .md) widoczne w grafie Obsidiana, w tym do issues projektu Cyber Sentinel.
+description: Konwertuje każdy wklejony lub dodany do folderu przedmiotu plik inny niż .md (pdf, docx, doc, pptx, ppt, xlsx, xls, odt, odp, ods, rtf) na plik Markdown: oryginał materiału z zajęć przenosi do materialy/ (poza gitem), a .md zapisuje w folderze zjazdu. Użyj zawsze, gdy użytkownik wkleja, dodaje lub wskazuje taki plik (prezentację, materiał od prowadzącego, pracę domową) albo prosi o konwersję do .md. Do każdego pliku .md tworzy też powiązania (linki do innych .md) widoczne w grafie Obsidiana, w tym do issues projektu Cyber Sentinel.
 ---
 
 # Konwersja plików do Markdown
 
-W tym repo do gita trafiają tylko pliki `.md` z treścią. Dokumenty (pdf, docx, pptx, xlsx itd.) są w `.gitignore`,
-więc ich treść musi zostać przeniesiona do pliku `.md`, inaczej nie trafi do repozytorium.
+W tym repo do gita trafiają tylko pliki `.md` z treścią. Oryginały od prowadzącego (pdf, docx, pptx, xlsx itd.) leżą
+w `zjazd-NN_<data>/materialy/`, który jest w `.gitignore`, więc ich treść musi zostać przeniesiona do pliku `.md`,
+inaczej nie trafi do repozytorium.
 
 ## Kiedy
 
@@ -17,10 +18,27 @@ Nie konwertuj kodu ani danych, które mają działać jako pliki (`.py`, `.js`, 
 
 ## Gdzie zapisać wynik
 
-- Ta sama nazwa i ten sam folder co oryginał, tylko rozszerzenie `.md`, np. `wyklad-2.pptx` → `wyklad-2.md`.
-- Plik w `materialy/` – zapytaj, czy `.md` ma powstać obok, bo materiały prowadzącego są tylko do odczytu.
-- Jeśli `.md` o tej nazwie już istnieje – nie nadpisuj, zapytaj.
-- Oryginału nie usuwaj, chyba że użytkownik o to poprosi (i tak jest ignorowany przez gita).
+Oryginał i wynik leżą w różnych miejscach:
+
+```
+zjazd-NN_<data>/
+├── materialy/          # oryginały od prowadzącego – tylko lokalnie (.gitignore), nie edytuj
+│   └── wyklad-2.pptx
+├── wyklad-2.md         # konwersja – ta sama nazwa, folder zjazdu, trafia do gita
+└── homework/
+```
+
+- **Materiał z zajęć** (prezentacja, konspekt, szablon od prowadzącego):
+  1. Jeśli oryginał leży bezpośrednio w folderze zjazdu, najpierw przenieś go do `materialy/` (utwórz folder, jeśli go nie ma).
+  2. Wynik zapisz w folderze zjazdu (poziom wyżej niż `materialy/`) pod tą samą nazwą z rozszerzeniem `.md`,
+     np. `materialy/wyklad-2.pptx` → `wyklad-2.md`.
+- **Plik w `homework/`** (Twoja wypełniona praca, dane testowe, szablon do oddania): zostaje w `homework/`,
+  a `.md` powstaje obok niego. Do `materialy/` nie przenoś.
+- Nie wiesz, czy to materiał zajęć, czy praca domowa? Zapytaj.
+- Nie zapisuj żadnych `.md` w `materialy/`, bo cały folder jest poza gitem.
+- Jeśli `.md` o tej nazwie już istnieje, nie nadpisuj, zapytaj.
+- Oryginału nie usuwaj, chyba że użytkownik o to poprosi.
+- W notce pod nagłówkiem i w odwołaniach podawaj samą nazwę oryginału (`wyklad-2.pptx`), bez linku.
 
 ## Jak wyciągnąć treść
 
@@ -95,7 +113,8 @@ Jak znaleźć powiązania:
 ## Na koniec
 
 1. Sprawdź, czy żaden slajd / strona / arkusz nie został pominięty (porównaj liczbę slajdów lub stron).
-2. Sprawdź, czy oryginał jest ignorowany: `git check-ignore -v <plik>`. Jeśli nie – zgłoś to użytkownikowi.
+2. Sprawdź, czy oryginał leży w `materialy/` (materiał zajęć) albo w `homework/` i czy jest ignorowany:
+   `git check-ignore -v <plik>`. Jeśli nie jest ignorowany, zgłoś to użytkownikowi.
 3. Sprawdź, czy sekcja „Powiązania” istnieje i czy każdy link względny wskazuje istniejący plik `.md`.
 4. W odpowiedzi podaj: ścieżkę nowego pliku, powiązania (w tym z Cyber Sentinel), co przepisano z obrazów, co pominięto i jakie błędy znaleziono w oryginale.
 5. Nie commituj bez prośby.

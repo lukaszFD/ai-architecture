@@ -12,14 +12,19 @@ Repo jest podzielone per przedmiot (`NN-<KOD>-<nazwa>/`), a wewnątrz per zjazd:
 
 ```
 <NN-KOD-przedmiot>/
-├── README.md                 # kod, prowadzący, ECTS
-├── zjazd-01_2026-11-07/      # zjazd-<NN>_<data dnia, w którym przedmiot miał zajęcia>
-│   ├── notatki.md            # notatka z zajęć (format niżej)
-│   ├── homework/             # praca domowa ZADANA na tym zjeździe
-│   ├── materialy/            # materiały od prowadzącego – tylko do odczytu, nie edytuj
-│   └── <ćwiczenie>/          # ćwiczenia z zajęć, np. test-inteligencji/
-└── projekt/                  # projekt zaliczeniowy przedmiotu (jeśli jest), z własnym README.md
+├── README.md                 # kod, prowadzący, ECTS, powiązania
+├── .claude/skills/           # konwersja-do-md, praca-domowa
+└── zjazd-01_2026-11-07/      # zjazd-<NN>_<data dnia, w którym przedmiot miał zajęcia>
+    ├── materialy/            # oryginały od prowadzącego (pdf, pptx, docx…) – tylko lokalnie (.gitignore), nie edytuj
+    ├── <materiał>.md         # konwersja oryginału z materialy/ (ta sama nazwa) – to jest notatka z zajęć
+    ├── <notatka>.md          # opcjonalnie własne notatki i ćwiczenia z zajęć
+    └── homework/             # praca domowa ZADANA na tym zjeździe (README.md + pliki pracy)
 ```
+
+- Gdy w folderze zjazdu pojawi się plik pdf, pptx, docx, xlsx itp., przenieś go do `materialy/` i przekonwertuj skillem
+  `konwersja-do-md`; `.md` zapisz w folderze zjazdu. Pliki w `homework/` (wypełnione prace, dane testowe) zostają na miejscu,
+  a ich `.md` powstaje obok. Na GitHub trafiają tylko pliki `.md` i kod.
+- Projekt końcowy (Cyber Sentinel) jest w przedmiocie `09-ASAI-PROJ09`, nie w folderach `projekt/` innych przedmiotów.
 
 - Data w nazwie folderu to dzień zjazdu (sobota albo niedziela), w którym **ten przedmiot** miał zajęcia, więc
   ten sam zjazd może mieć w różnych przedmiotach różną datę (np. `zjazd-03_2026-12-05` w INT03 i `zjazd-03_2026-12-06` w GENAI02).
@@ -53,7 +58,7 @@ Przedmioty: `01-ASAI-LLM01` fundamenty LLM · `02-ASAI-GENAI02` RAG/agenci · `0
 - Komentarze w kodzie po angielsku.
 - Nie zmieniaj istniejących notatek ani kodu bez pytania – najpierw opisz, co chcesz zmienić i dlaczego.
 - Nie refaktoruj kodu bez wyraźnej zgody.
-- Nie ruszaj plików w `materials/`.
+- Nie edytuj plików w `materialy/` (wolno je tylko tam przenosić i czytać przy konwersji).
 - Przy nowych pojęciach dopisuj je do `glossary.md` (krótka definicja + link do notatki, w której się pojawiły).
 - Unikaj nadmiaru linków w dokumentacji – tylko te, które naprawdę coś wnoszą.
 - Preferuj praktyczne, gotowe do użycia rozwiązania zamiast teorii.
@@ -76,6 +81,7 @@ Przedmioty: `01-ASAI-LLM01` fundamenty LLM · `02-ASAI-GENAI02` RAG/agenci · `0
   - „Pozdrawiam,” i podpis: Łukasz Dejko.
 
 ## Format notatek
+Dotyczy notatek pisanych samodzielnie. Konwersje materiałów mają format opisany w skillu `konwersja-do-md`.
 - Nagłówek: przedmiot, data, prowadzący.
 - Sekcje: Kluczowe tezy / Szczegóły / Odniesienie do praktyki w banku (IAM, compliance, ryzyko) / Pytania otwarte.
 - Diagramy w Mermaid, bezpośrednio w pliku .md.

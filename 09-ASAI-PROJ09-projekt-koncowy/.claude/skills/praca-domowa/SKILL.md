@@ -10,7 +10,9 @@ Zasady ogólne są w `.claude/CLAUDE.md` (sekcja „Prace domowe”). Ten skill 
 ## Gdzie
 
 - Folder: `<NN-KOD-przedmiot>/<zjazd-NN_data>/homework/`, w zjeździe, na którym pracę **zadano**.
-- Źródło zadania (prezentacja) najpierw przekonwertuj skillem `konwersja-do-md`.
+- Źródło zadania (prezentacja) leży w `zjazd-NN_<data>/materialy/`, a jego konwersja `.md` w folderze zjazdu. Jeśli konwersji
+  jeszcze nie ma, najpierw zrób ją skillem `konwersja-do-md`. W README jako źródło podawaj nazwę oryginału i link względny
+  do jego wersji `.md` (np. `../wyklad-2.md`), nigdy do pliku w `materialy/`.
 
 ## Linki do repozytorium
 

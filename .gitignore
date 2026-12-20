@@ -1,6 +1,8 @@
 .idea/
 
-# Documents: only their .md conversions go to git (see skill konwersja-do-md)
+# Lecturer originals live in zjazd-*/materialy/ and stay local; only .md conversions go to git (see skill konwersja-do-md)
+materialy/
+# Documents elsewhere (e.g. homework/) are ignored by extension
 *.pdf
 *.PDF
 *.docx
